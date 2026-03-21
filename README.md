@@ -8,7 +8,7 @@ Public materials for readers of the Telegram channel [@FactoryDS](https://t.me/F
 
 ## Current files
 ### materials
-- [`OPENCLAW_OBSIDIAN_VAULT_REBUILD.md`](./materials/OPENCLAW_OBSIDIAN_VAULT_REBUILD.md) — rebuild spec for recreating the full OpenClaw + Obsidian setup.
+- [`OPENCLAW_OBSIDIAN_VAULT_REBUILD.md`](./materials/OPENCLAW_OBSIDIAN_VAULT_REBUILD.md) — companion guide explaining how the sample vault works, what still needs to be configured outside the vault, and which cron jobs/prompts to use.
 
 ### sample-vault
 - a clean, copyable vault structure with system docs, templates, scripts, and guardrails.
