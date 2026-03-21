@@ -1,6 +1,6 @@
 # OpenClaw + Obsidian Vault Companion Guide
 
-This file is meant to ship **alongside** `sample-vault/`.
+This file is meant to ship **alongside** `obsidian_setup/vault_template/`.
 
 That means it should **not** duplicate the vault contents file-by-file.
 Instead, it explains:
@@ -14,12 +14,12 @@ Instead, it explains:
 
 # 1. What ships in this repo
 
-This repo has two parts:
+This repo section has two parts:
 
-- `sample-vault/` — the actual sample Obsidian vault scaffold
-- `materials/OPENCLAW_OBSIDIAN_VAULT_REBUILD.md` — this companion guide
+- `obsidian_setup/vault_template/` — the actual sample Obsidian vault scaffold
+- `obsidian_setup/agent_setup.md` — this companion guide
 
-## What is already in `sample-vault/`
+## What is already in `obsidian_setup/vault_template/`
 
 Do **not** re-document these inline unless you are changing them.
 They already exist inside the vault:
@@ -144,12 +144,12 @@ These are meant to block obvious secret commits and support safe nightly snapsho
 
 ## Step 1: copy the scaffold
 
-Copy `sample-vault/` to the real vault location.
+Copy `obsidian_setup/vault_template/` to the real vault location.
 
 Example:
 
 ```bash
-cp -R sample-vault /path/to/ObsidianVault
+cp -R obsidian_setup/vault_template /path/to/ObsidianVault
 ```
 
 From this point on, treat that copied directory as `<VAULT_PATH>`.
@@ -181,7 +181,7 @@ This file is just the companion setup guide.
 
 # 4. Non-vault setup you still need to do
 
-These parts are **not** fully contained in `sample-vault/` and must be configured for the real environment.
+These parts are **not** fully contained in `obsidian_setup/vault_template/` and must be configured for the real environment.
 
 ## 4.1 Replace environment-specific values
 
