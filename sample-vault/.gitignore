@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# Editor/temp noise
+*.swp
+*.tmp
+
+# Obsidian local UI state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# Installed plugin code + plugin-local data
+.obsidian/plugins/
+.smart-env/
