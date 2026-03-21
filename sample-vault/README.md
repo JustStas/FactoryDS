@@ -1,8 +1,8 @@
-# Sample Vault
+# ObsidianVault
 
-Empty sample Obsidian vault scaffold for human + agent collaboration.
+Opinionated vault built for **human + agent collaboration**.
 
-Start here:
+Start here: [[00-System/README]] and [[05-Maps/Home-MOC]].
+
+## Agent entry point
 - [[AGENTS]]
-- [[00-System/README]]
-- [[05-Maps/Home-MOC]]

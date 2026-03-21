@@ -12,8 +12,7 @@ cat > "$P/_index.md" <<EOF
 ---
 type: project
 status: active
-created: $(date +%F)
-tags: [type/project, status/active]
+owner: <HUMAN_NAME>
 ---
 
 # $NAME
@@ -35,20 +34,24 @@ cat > "$P/context.md" <<EOF
 ## Background
 
 ## Constraints
+
+## Links
 EOF
 cat > "$P/decisions.md" <<EOF
 # Decisions
 
 ## Decision Log
+
 EOF
 cat > "$P/tasks.md" <<EOF
 # Tasks
 
 ## Backlog
-- [ ]
+- [ ] 
 
 ## In Progress
 
 ## Done
+
 EOF
 echo "Created project scaffold: $P"

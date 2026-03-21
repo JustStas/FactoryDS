@@ -7,7 +7,7 @@ tags: [type/daily]
 # {{date}}
 
 ## Priorities
-- [ ]
+- [ ] 
 
 ## Notes
 

@@ -16,5 +16,12 @@
 
 ## Update style
 - Keep existing headings
-- Append under the right heading
+- Append under the right heading, don’t rewrite whole files unless asked
+- Include source links/backlinks when adding synthesized content
 - Prefer `[[wikilinks]]` over plain-text references when a stable note exists
+
+## Sensitivity conventions
+- Treat `98-Private-Restricted/` as local-only/private by default.
+- If a note has `agent_access: deny` or `sensitivity: private`, do not read, quote, summarize, or edit it unless explicitly asked.
+- If a note has `agent_access: local-only`, only local/trusted/manual agent workflows may access it; cloud-backed agents should not.
+- When in doubt, keep sensitive material out of summary outputs and move or propose moving it to `98-Private-Restricted/`.

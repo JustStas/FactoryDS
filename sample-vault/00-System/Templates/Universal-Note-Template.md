@@ -1,10 +1,11 @@
 ---
-title:
+title: 
 created: {{date}}
 updated: {{date}}
 type: note
 status: active
 tags: []
+aliases: []
 ---
 
 ## TL;DR
@@ -16,3 +17,6 @@ tags: []
 ## Decisions
 
 ## Next Actions
+
+## Links
+- 

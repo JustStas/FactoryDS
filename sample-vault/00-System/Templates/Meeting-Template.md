@@ -1,19 +1,30 @@
 ---
 type: meeting
 title: "{{title}}"
+project: ""
 date: {{date}}
-tags: [type/meeting]
+start: ""
+end: ""
+participants: []
+status: active
+tags: [type/meeting, status/active]
+aliases: []
 ---
 
 # Meeting: {{title}}
 
-## Participants
+## Context
 
 ## Agenda
 
 ## Notes
 
 ## Decisions
+- [ ] Capture accepted decisions in [[../decisions]].
 
-## Actions
-- [ ]
+## Action Items
+- [ ] [owner:: ] [due:: ] [task:: ]
+
+## Links
+- Project index: [[../_index]]
+- Project tasks: [[../tasks]]
