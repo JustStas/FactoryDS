@@ -1,5 +1,7 @@
 # Tag Taxonomy
 
+Use tags sparingly; prefer links first.
+
 ## Status
 - `#status/active`
 - `#status/blocked`

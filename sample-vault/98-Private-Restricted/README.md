@@ -8,3 +8,5 @@ Rules:
 - If a note outside this folder becomes sensitive, move it here or mark it with frontmatter like:
   - `agent_access: deny`
   - `sensitivity: private`
+
+This README is intentionally versioned. The actual private contents are not.

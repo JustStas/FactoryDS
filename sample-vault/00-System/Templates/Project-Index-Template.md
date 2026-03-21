@@ -1,6 +1,7 @@
 ---
 type: project
 status: active
+owner: <HUMAN_NAME>
 created: {{date}}
 tags: [type/project, status/active]
 ---
@@ -17,3 +18,7 @@ tags: [type/project, status/active]
 - [[context]]
 - [[decisions]]
 - [[tasks]]
+
+## Latest Summary
+
+## Links

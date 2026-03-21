@@ -1,6 +1,6 @@
 # Vault Operating System
 
-This vault is structured for fast human use and safe agent automation.
+This vault is structured for **fast human use** and **safe agent automation**.
 
 ## Zones
 - `01-Inbox` — raw capture
@@ -10,18 +10,18 @@ This vault is structured for fast human use and safe agent automation.
 - `05-Maps` — MOCs and navigation
 - `06-Archive` — completed/retired
 
-## Core rules
+## Core Rules
 1. Agents only write to canonical project files and Inbox/Daily by default.
 2. Decisions go in `decisions.md`, tasks in `tasks.md`.
 3. Summaries and synthesis go in `summaries/`.
 4. New unclassified notes go to `01-Inbox`.
 
 ## Operating docs
-- [[Docs/Human-Agent-Vault-Best-Practices]]
-- [[Workflows]]
-- [[Linking-Policy]]
-- [[Git-Workflow]]
-- [[Semantic-Retrieval]]
+- [[Docs/Human-Agent-Vault-Best-Practices]] — researched standards + midnight triage SOP.
+- [[Workflows]] — capture/project/knowledge/archive flows and cadence.
+- [[Linking-Policy]] — wikilink rules and minimum link density expectations.
+- [[Git-Workflow]] — Git safety, hooks, and nightly snapshot workflow.
+- [[Semantic-Retrieval]] — local-first semantic discovery layer.
 
 ## Agent docs
 - [[Agent-Handbook]]

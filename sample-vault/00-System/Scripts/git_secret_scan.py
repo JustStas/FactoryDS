@@ -27,6 +27,10 @@ TEXT_EXTS = {
 }
 
 
+def run(*args: str) -> str:
+    return subprocess.check_output(args, cwd=ROOT, text=True)
+
+
 def staged_files() -> list[str]:
     out = subprocess.check_output(
         ["git", "diff", "--cached", "--name-only", "--diff-filter=ACMR", "-z"],
