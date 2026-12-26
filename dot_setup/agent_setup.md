@@ -1,5 +1,7 @@
 # ChatGPT Dot setup
 
+For local memory, Codex delegation and a more detailed weekly review, choose the [full setup](./full_setup.md). It includes the basic setup and can upgrade it in place.
+
 **How to use it:** Send your Dot a link to this file and say: “Read this Markdown file in full and use it to set yourself up. Ask only for information you don’t already have, then show me the exact changes before saving them.”
 
 ---
